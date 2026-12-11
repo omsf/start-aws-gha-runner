@@ -1,5 +1,8 @@
 # start_aws_gha_runner
 This repository contains the code to start a GitHub Actions runner on an AWS EC2 instance.
+
+Documentation for GHA Runner may be found at: https://gha-runner.readthedocs.io/en/latest/aws/
+
 ## Inputs
 | Input                 | Description                                                                                                        | Required for start | Default |
 |-----------------------|--------------------------------------------------------------------------------------------------------------------|------------------- |---------|
